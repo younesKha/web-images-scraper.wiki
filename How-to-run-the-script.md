@@ -1,12 +1,12 @@
 How to run the script
 
-first: install require packages.
+first: install requires packages.
 
-`pip instal -r req.txt`
+`pip install -r req.txt`
 
 
-secand: run main command with two arguments 
-1) url 2) folder name to save the images in
+second: run the main command with two arguments 
+1) URL 2) folder name to save the images in
 
 py wis.py https://www.carmax.com imgs\
 
@@ -14,7 +14,7 @@ py wis.py https://www.carmax.com imgs\
 
 
 
-thired: the results images will saved in imgs folders
+third: the results images will be saved in imgs folders
 
 ![results images saved](https://i.imgur.com/PXnfEXH.gif)
 
